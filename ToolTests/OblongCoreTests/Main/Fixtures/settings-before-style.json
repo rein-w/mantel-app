@@ -1,0 +1,27 @@
+{
+  "allowsAnyShortcut" : false,
+  "gap" : 12,
+  "hidesMenuBarIcon" : true,
+  "ignoredApps" : [
+    "com.apple.Terminal"
+  ],
+  "movesCursorAcrossDisplays" : true,
+  "reflowShortcut" : null,
+  "repeatMode" : 0,
+  "restoresSizeWhenUnsnapped" : false,
+  "shortcuts" : {
+    "center" : {
+      "keyCode" : 8,
+      "modifierFlags" : 1310720
+    },
+    "leftHalf" : {
+      "keyCode" : 123,
+      "modifierFlags" : 786432
+    }
+  },
+  "showsTodo" : true,
+  "snapsByDragging" : true,
+  "todoApp" : "com.apple.reminders",
+  "todoEnabled" : true,
+  "todoWidth" : 350
+}

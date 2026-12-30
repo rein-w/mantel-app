@@ -1,0 +1,66 @@
+{
+  "bedtimeReminder" : true,
+  "darkAtSunset" : true,
+  "displays" : {
+    "D1" : {
+      "isOn" : true,
+      "strength" : 1.2
+    }
+  },
+  "followsTimeZone" : false,
+  "isOn" : false,
+  "methods" : {
+    "D1" : "overlay"
+  },
+  "pausesInFullScreen" : true,
+  "rules" : [
+    {
+      "bundleID" : "com.apple.Photos",
+      "effect" : "off",
+      "name" : "Photos"
+    }
+  ],
+  "schedule" : {
+    "bedtime" : {
+      "brightness" : 0.8,
+      "kelvin" : 1900
+    },
+    "bedtimeStart" : 1380,
+    "day" : {
+      "brightness" : 1,
+      "kelvin" : 4000
+    },
+    "fadeSeconds" : 1200,
+    "place" : {
+      "latitude" : -33.867,
+      "longitude" : 151.217,
+      "name" : "Sydney"
+    },
+    "sunset" : {
+      "brightness" : 1,
+      "kelvin" : 3400
+    },
+    "sunsetStart" : {
+      "sun" : {
+        "offset" : -30
+      }
+    },
+    "wakeTime" : 480,
+    "weekendWakeTime" : 540
+  },
+  "shortcuts" : {
+    "toggle" : {
+      "keyCode" : 37,
+      "modifiers" : 1835008
+    },
+    "trueColours" : {
+      "keyCode" : 17,
+      "modifiers" : 1835008
+    },
+    "warmer" : {
+      "keyCode" : 126,
+      "modifiers" : 1310720
+    }
+  },
+  "version" : 1
+}

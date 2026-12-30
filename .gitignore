@@ -1,0 +1,6 @@
+.build/
+build/
+.DS_Store
+/satchel/source/
+/satchel/build/
+/satchel/Satchel.app/

@@ -1,0 +1,36 @@
+{
+  "alertSound" : "marimba",
+  "alertVolume" : 0.35,
+  "autoStartBreaks" : true,
+  "autoStartSessions" : true,
+  "breaks" : "shortOnly",
+  "hotKeys" : {
+    "skip" : {
+      "keyCode" : 97,
+      "modifiers" : 0
+    },
+    "toggle" : {
+      "keyCode" : 49,
+      "modifiers" : 786432
+    }
+  },
+  "keepAwake" : true,
+  "lastWidgetSize" : "medium",
+  "longBreakMinutes" : 22,
+  "manualFinish" : true,
+  "menuBarStyle" : "time",
+  "muteTicksInBreaks" : false,
+  "pauseOnSleep" : true,
+  "resetAfterInactivity" : true,
+  "resumeOnWake" : true,
+  "sessionMinutes" : 45,
+  "sessionsPerCycle" : 5,
+  "shortBreakMinutes" : 7,
+  "showCompletedOnly" : true,
+  "tickSound" : "wood",
+  "tickVolume" : 0.2,
+  "ticks" : true,
+  "widgetOnAllSpaces" : false,
+  "widgetShowsControlsOnHover" : false,
+  "widgetSize" : "large"
+}
